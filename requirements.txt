@@ -1,0 +1,9 @@
+langgraph
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+pypdf
+tavily-python
+ipykernel
+python-dotenv
+streamlit

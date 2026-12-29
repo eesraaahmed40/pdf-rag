@@ -1,0 +1,7 @@
+# Only this computer can open the app. Otherwise anyone on your network could use your API keys.
+[server]
+address = "localhost"
+
+# Do not send usage statistics to Streamlit.
+[browser]
+gatherUsageStats = false
